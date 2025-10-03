@@ -15,5 +15,4 @@ input.onButtonPressed(Button.A, function () {
     numberOfcookies = numberOfcookies + 1
     basic.clearScreen()
     basic.showNumber(numberOfcookies)
-}
-)
+})
